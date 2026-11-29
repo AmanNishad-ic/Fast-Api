@@ -1,0 +1,202 @@
+[
+    {
+        "id": 1,
+        "name": "Rahul Sharma",
+        "age": 20,
+        "gender": "Male",
+        "email": "rahul@gmail.com",
+        "course": "Python",
+        "marks": 85,
+        "city": "Mumbai"
+    },
+    {
+        "id": 2,
+        "name": "Aman Verma",
+        "age": 21,
+        "gender": "Male",
+        "email": "aman@gmail.com",
+        "course": "Data Science",
+        "marks": 90,
+        "city": "Delhi"
+    },
+    {
+        "id": 3,
+        "name": "Priya Patel",
+        "age": 19,
+        "gender": "Female",
+        "email": "priya@gmail.com",
+        "course": "AI & ML",
+        "marks": 78,
+        "city": "Ahmedabad"
+    },
+    {
+        "id": 4,
+        "name": "Rohit Singh",
+        "age": 22,
+        "gender": "Male",
+        "email": "rohit@gmail.com",
+        "course": "Python",
+        "marks": 92,
+        "city": "Bhopal"
+    },
+    {
+        "id": 5,
+        "name": "Sneha Gupta",
+        "age": 20,
+        "gender": "Female",
+        "email": "sneha@gmail.com",
+        "course": "Web Development",
+        "marks": 88,
+        "city": "Pune"
+    },
+    {
+        "id": 6,
+        "name": "Vikas Yadav",
+        "age": 23,
+        "gender": "Male",
+        "email": "vikas@gmail.com",
+        "course": "Data Science",
+        "marks": 75,
+        "city": "Indore"
+    },
+    {
+        "id": 7,
+        "name": "Neha Sharma",
+        "age": 21,
+        "gender": "Female",
+        "email": "neha@gmail.com",
+        "course": "AI & ML",
+        "marks": 95,
+        "city": "Jaipur"
+    },
+    {
+        "id": 8,
+        "name": "Karan Mehta",
+        "age": 20,
+        "gender": "Male",
+        "email": "karan@gmail.com",
+        "course": "Python",
+        "marks": 68,
+        "city": "Surat"
+    },
+    {
+        "id": 9,
+        "name": "Anjali Joshi",
+        "age": 19,
+        "gender": "Female",
+        "email": "anjali@gmail.com",
+        "course": "Web Development",
+        "marks": 82,
+        "city": "Nagpur"
+    },
+    {
+        "id": 10,
+        "name": "Sahil Khan",
+        "age": 22,
+        "gender": "Male",
+        "email": "sahil@gmail.com",
+        "course": "Data Science",
+        "marks": 89,
+        "city": "Mumbai"
+    },
+    {
+        "id": 11,
+        "name": "Pooja Mishra",
+        "age": 20,
+        "gender": "Female",
+        "email": "pooja@gmail.com",
+        "course": "Python",
+        "marks": 91,
+        "city": "Lucknow"
+    },
+    {
+        "id": 12,
+        "name": "Arjun Kumar",
+        "age": 21,
+        "gender": "Male",
+        "email": "arjun@gmail.com",
+        "course": "AI & ML",
+        "marks": 76,
+        "city": "Patna"
+    },
+    {
+        "id": 13,
+        "name": "Riya Das",
+        "age": 19,
+        "gender": "Female",
+        "email": "riya@gmail.com",
+        "course": "Data Science",
+        "marks": 87,
+        "city": "Kolkata"
+    },
+    {
+        "id": 14,
+        "name": "Mohit Jain",
+        "age": 23,
+        "gender": "Male",
+        "email": "mohit@gmail.com",
+        "course": "Web Development",
+        "marks": 72,
+        "city": "Indore"
+    },
+    {
+        "id": 15,
+        "name": "Kavita Rao",
+        "age": 20,
+        "gender": "Female",
+        "email": "kavita@gmail.com",
+        "course": "Python",
+        "marks": 94,
+        "city": "Hyderabad"
+    },
+    {
+        "id": 16,
+        "name": "Deepak Verma",
+        "age": 22,
+        "gender": "Male",
+        "email": "deepak@gmail.com",
+        "course": "AI & ML",
+        "marks": 81,
+        "city": "Delhi"
+    },
+    {
+        "id": 17,
+        "name": "Simran Kaur",
+        "age": 21,
+        "gender": "Female",
+        "email": "simran@gmail.com",
+        "course": "Data Science",
+        "marks": 96,
+        "city": "Chandigarh"
+    },
+    {
+        "id": 18,
+        "name": "Varun Shah",
+        "age": 20,
+        "gender": "Male",
+        "email": "varun@gmail.com",
+        "course": "Web Development",
+        "marks": 65,
+        "city": "Vadodara"
+    },
+    {
+        "id": 19,
+        "name": "Meera Nair",
+        "age": 19,
+        "gender": "Female",
+        "email": "meera@gmail.com",
+        "course": "Python",
+        "marks": 86,
+        "city": "Kochi"
+    },
+    {
+        "id": 20,
+        "name": "Aditya Roy",
+        "age": 22,
+        "gender": "Male",
+        "email": "aditya@gmail.com",
+        "course": "AI & ML",
+        "marks": 79,
+        "city": "Bangalore"
+    }
+]
