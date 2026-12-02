@@ -1,130 +1,190 @@
 ⚡ FastAPI Comprehensive Guide & Implementation
 
-A modular collection of FastAPI concepts, patterns, and production-ready integrations.
+A modular, hands-on repository covering essential to production-ready FastAPI concepts, architectures, and integrations.
 
 📖 Overview
 
-This repository serves as a hands-on reference and modular codebase covering essential to advanced FastAPI features. Each file and sub-directory isolates a specific backend engineering concept—ranging from basic routing and Pydantic validation to WebSockets, OAuth2 security, caching, rate limiting, and automated API testing.
+This repository is a structured reference and modular codebase designed to demonstrate how FastAPI works from the ground up. Each file and sub-package isolates a specific backend engineering concept—ranging from routing and Pydantic validation to OAuth2 JWT authentication, real-time WebSockets, rate limiting, caching, and automated testing.
 
-✨ Key Modules & Features
+✨ Feature Breakdown
 
-🧱 Core Fundamentals
+Category
 
-Routing & Parameters (main.py, path_query_body.py): Handling path parameters, query strings, and request bodies.
+Module / Folder
 
-Data Validation (Pydantic.py, Nested_model.py, responce_model.py): Schema enforcement, nested data structures, and response filtering using Pydantic.
+Description
 
-CRUD Operations (CRUD_Opration.py): Standard Create, Read, Update, and Delete RESTful endpoints backed by JSON (data.json) and databases.
+Core Routing
 
-Status Codes & Errors (Status_code_Responses.py, Exception_Handling.py): Custom HTTP status codes and global/route-specific exception handlers.
+main.py, path_query_body.py
 
-🗄️ Database & Storage
+Path parameters, query strings, request bodies, and JSON file reading (data.json).
 
-SQLite & SQLAlchemy (sql_lite.py, SQLAIChemy.py, Database_Integration.py): Relational database connections, ORM models, and session management (test.db, test_sqlalchemy.db).
+Data Validation
 
-File Handling (File_upload_static_files.py): Multipart file uploads (uploads/) and serving static assets.
+Pydantic.py, Nested_model.py, responce_model.py
 
-🔐 Security, Middleware & Architecture
+Schema enforcement, nested models (User + Address), and response filtering.
 
-Authentication (Outh2.py): Securing endpoints with OAuth2 password flow and token authentication.
+CRUD Operations
 
-Dependency Injection (Dependency_Injection.py): Reusable dependencies for shared logic, database sessions, and security.
+CRUD_Opration.py
 
-Middleware & CORS (Middlewere.py, CORS_Handling.py): Request/response interception and Cross-Origin Resource Sharing configuration.
+Complete in-memory RESTful Create, Read, Update, and Delete endpoints.
 
-Configuration (config.py, Environment_Variables.py): Managing app settings and environment variables safely.
+Error & Status
 
-🚀 Advanced Capabilities
+Status_code_Responses.py, Exception_Handling.py
 
-Real-Time Communication (WebSocket.py): Bi-directional event-driven communication via WebSockets.
+Custom HTTP status codes (201, 404) and custom Exception handlers.
 
-Performance & Protection (Caching/, Rate-Limiting/, Pagination/): Response caching, request throttling, and paginated data delivery.
+Databases
 
-External Integrations (Therid_Party_API/, Web_Crawling/): Consuming external REST APIs and scraping/crawling web data.
+sql_lite.py, SQLAIChemy.py, Database_Integration.py
 
-Automated Testing (Testing_API/): Unit and integration test suites powered by pytest and FastAPI's TestClient.
+Raw sqlite3 setup and full SQLAlchemy ORM CRUD operations.
 
-📂 Project Structure
+Security & Auth
+
+Outh2.py, Dependency_Injection.py
+
+OAuth2 Password flow, JWT token creation/verification, bcrypt hashing, and Depends().
+
+Middleware & Config
+
+Middlewere.py, CORS_Handling.py, config.py, Environment_Variables.py
+
+Execution time logging middleware, CORS policies, and .env variable management.
+
+Files & Static
+
+File_upload_static_files.py, uploads/
+
+Multipart file uploads (UploadFile) and serving static assets via StaticFiles.
+
+Real-Time
+
+WebSocket.py
+
+Bi-directional WebSocket server endpoint (/ws) with JSON messaging.
+
+Performance
+
+Caching/, Rate-Limiting/, Pagination/
+
+In-memory TTL caching (60s) and IP-based request throttling (slowapi).
+
+External Data
+
+Therid_Party_API/, Web_Crawling/
+
+Consuming external REST APIs (requests) and scraping headlines (BeautifulSoup4).
+
+Testing
+
+Testing_API/
+
+Automated endpoint unit tests using pytest and FastAPI's TestClient.
+
+📂 Repository Architecture
 
 fast_api/
-├── Caching/                    # Caching strategies for faster API responses
-├── Pagination/                 # Pagination logic for large datasets
-├── Rate-Limiting/              # Request rate-limiting implementation
-├── Testing_API/                # Pytest test cases (Test_Api.py)
-├── Therid_Party_API/           # External API consumption examples
-├── Web_Crawling/               # Web scraping & crawling endpoints
-├── uploads/                    # Directory for uploaded static files
-├── CRUD_Opration.py            # Complete CRUD endpoint examples
-├── CORS_Handling.py            # CORS middleware setup
-├── Database_Integration.py     # Full database integration workflow
-├── Dependency_Injection.py     # FastAPI Depends() examples
-├── Environment_Variables.py    # Environment config loading
-├── Exception_Handling.py       # Custom HTTPException handlers
-├── File_upload_static_files.py # File upload & static mounting
-├── Middlewere.py               # Custom HTTP middleware
-├── Nested_model.py             # Complex nested Pydantic models
-├── Outh2.py                    # OAuth2 authentication & authorization
-├── Pydantic.py                 # Base Pydantic schema definitions
-├── SQLAIChemy.py               # SQLAlchemy ORM setup
-├── Status_code_Responses.py    # Custom status code handling
-├── WebSocket.py                # Real-time WebSocket endpoints
-├── config.py                   # Application configuration
-├── data.json                   # Sample JSON data store
-├── main.py                     # Primary FastAPI entry point
-├── path_query_body.py          # Path, query, and body parameter examples
-├── responce_model.py           # Response model serialization
-└── sql_lite.py                 # Direct SQLite database connection
+├── Caching/
+│   └── main.py                     # 60-second in-memory cache for scraped news
+├── Pagination/
+│   └── main.py                     # Pagination module placeholder
+├── Rate-Limiting/
+│   └── main.py                     # IP-based rate limiting (5 req/min) via SlowAPI
+├── Testing_API/
+│   ├── main.py                     # Target endpoints for unit testing
+│   └── Test_Api.py                 # Pytest suite using TestClient
+├── Therid_Party_API/
+│   └── main.py                     # External REST API integration (JSONPlaceholder)
+├── Web_Crawling/
+│   └── main.py                     # Web scraping headlines with BeautifulSoup4
+├── uploads/                        # Storage directory for uploaded static files
+│
+├── CRUD_Opration.py                # In-memory Todo CRUD API
+├── CORS_Handling.py                # Cross-Origin Resource Sharing setup
+├── Database_Integration.py         # Full SQLAlchemy + SQLite Todo CRUD API
+├── Dependency_Injection.py         # Reusable auth & user dependencies with Depends()
+├── Environment_Variables.py        # CORS configuration driven by environment settings
+├── Exception_Handling.py           # Custom exception classes & JSON handlers
+├── File_upload_static_files.py     # Upload, list, and serve static files
+├── Middlewere.py                   # HTTP middleware for request timing logs
+├── Nested_model.py                 # Nested Pydantic schemas
+├── Outh2.py                        # OAuth2 + JWT login & protected routes
+├── Pydantic.py                     # Base Pydantic imports & setup
+├── SQLAIChemy.py                   # SQLAlchemy engine, session & model setup
+├── Status_code_Responses.py        # Custom HTTP status codes & HTTPException
+├── WebSocket.py                    # Real-time WebSocket communication endpoint
+├── config.py                       # Environment loader using python-dotenv
+├── data.json                       # Sample student dataset
+├── main.py                         # Primary FastAPI entry point
+├── path_query_body.py              # Path, query, and body parameter handling
+├── responce_model.py               # Filtering sensitive fields with response_model
+└── sql_lite.py                     # Native Python sqlite3 connection
 
 
-🚀 Getting Started
+🚀 Quick Start Guide
 
-1. Prerequisites
-
-Ensure you have Python 3.11+ installed on your system.
-
-2. Installation
-
-Clone the repository and install the required dependencies:
+1. Clone & Set Up Environment
 
 git clone <your-repository-url>
 cd fast_api
 
-# Create and activate a virtual environment
+# Create a virtual environment
 python -m venv venv
-source venv/bin/activate  # On Windows: venv\Scripts\activate
 
-# Install FastAPI, Uvicorn, and common dependencies
-pip install fastapi uvicorn sqlalchemy pydantic pytest httpx
+# Activate on macOS / Linux
+source venv/bin/activate
+
+# Activate on Windows
+venv\Scripts\activate
 
 
-3. Running Any Module
+2. Install Dependencies
 
-Because each file is structured as a standalone FastAPI example, you can run main.py or any specific topic file directly with Uvicorn:
+pip install fastapi uvicorn sqlalchemy pydantic python-dotenv requests beautifulsoup4 slowapi python-jose[cryptography] passlib[bcrypt] python-multipart pytest httpx
 
-# Run the main application
+
+3. Environment Variables (Optional)
+
+If you are running config.py or Environment_Variables.py, create a .env file in the root directory:
+
+origin=http://localhost:5173
+DB_URL=sqlite:///./test_sqlalchemy.db
+SECRET_KEY=your_super_secret_key
+
+
+4. Run Any Module
+
+Each file is self-contained and can be launched directly with Uvicorn:
+
+# Run the main entry point
 uvicorn main:app --reload
 
-# Or run a specific module (e.g., OAuth2 or WebSockets)
+# Run OAuth2 JWT Authentication example
 uvicorn Outh2:app --reload
+
+# Run WebSocket server
 uvicorn WebSocket:app --reload
 
+# Run a module inside a subdirectory
+uvicorn Rate-Limiting.main:app --reload
 
-4. Interactive API Documentation
 
-Once the server is running, access the built-in interactive documentation in your browser:
+📚 Interactive API Docs
+
+Once any server is running, FastAPI automatically generates interactive documentation:
 
 Swagger UI: http://127.0.0.1:8000/docs
 
 ReDoc: http://127.0.0.1:8000/redoc
 
-🧪 Running Tests
+🧪 Running Automated Tests
 
-Navigate to the Testing_API directory and run pytest to verify the endpoints:
+To execute the pytest suite inside Testing_API/:
 
 cd Testing_API
-pytest Test_Api.py
-
-
-💡 Best Practices Note
-
-Git Hygiene: Consider adding a .gitignore file to exclude __pycache__/, .pytest_cache/, virtual environments (venv/), and local SQLite database files (*.db) from version control.
+pytest Test_Api.py -v
